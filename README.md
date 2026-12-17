@@ -3,6 +3,19 @@
 ## Overview
 A Streamlit template-based conversational AI demo using the OpenAI Python SDK and Chat Completions API.
 
+## Implementation evidence
+
+[View original Streamlit implementation](streamlit_app.py). The application uses password-masked key input, a message list in session state and streamed Chat Completions. It is a template-based learning demo, not an original RAG or agentic system.
+
+## Manual verification checklist
+
+- No key entered: app prompts for a key.
+- Valid API key and available model: message is sent and streamed response displayed.
+- Second prompt: prior messages are included in history during the current session.
+- Invalid key, API limit or unavailable model: add explicit exception handling before a production release.
+
+This checklist describes expected behavior, not completed live API testing.
+
 ## Features
 - Password-masked API key input.
 - Interactive chat interface.
